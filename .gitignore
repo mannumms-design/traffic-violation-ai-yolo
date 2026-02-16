@@ -1,0 +1,7 @@
+venv/
+output/
+__pycache__/
+*.pyc
+Detect_Traffic_Video.mp4
+TrafficViolationNotes.txt
+.env
